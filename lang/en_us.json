@@ -43,6 +43,7 @@
   "modoru.options.toggle.on": "ON",
   "modoru.options.toggle.off": "OFF",
 
+  "modoru.options.option.particle": "Particles",
   "modoru.options.option.particle.tooltip": "Enable beauty particles which spawns around you and when you are damaging an entity. Other players see your particles too, but two times fewer. Works only with subscription!",
   "modoru.options.option.particle.cherry": "Cherry",
   "modoru.options.option.particle.pale": "Pale Oak",
@@ -62,6 +63,12 @@
 
   "modoru.options.option.receive_group_invitations": "Receive group invitations",
   "modoru.options.option.receive_group_invitations.tooltip": "Allows group owners to invite you to their groups.",
+
+  "modoru.options.option.preferred_chat_channel": "Preferred chat channel",
+  "modoru.options.option.preferred_chat_channel.tooltip": "Choose your default chat channel (Local, Global or Group).\nYou can override this preference for individual messages by adding a prefix:\n\n- ! - Switch to the opposite of your preffered channel (Local ⇔ Global). If your preferred channel is Group, switches to global.\n- % - Switch to the remaining channel (Group ⇔ Local, depending on your preference).\n- No prefix - Use your preferred chat channel.\n\nLocal is the default preference.",
+  "modoru.options.option.preferred_chat_channel.local": "Local",
+  "modoru.options.option.preferred_chat_channel.group": "Group",
+  "modoru.options.option.preferred_chat_channel.global": "Global",
 
   "modoru.groups.info_name": "Group",
   "modoru.groups.info_owner": "Owner",
